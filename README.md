@@ -1,6 +1,8 @@
 
 # StudyBuddy AI - Your Personalized Learning Tutor
 
+![image.png](image.png)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![React](https://img.shields.io/badge/React-19-blue?logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)](https://www.typescriptlang.org/)
@@ -172,7 +174,7 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ## 📧 Contact
 
-Ajay S - [GitHub](https://github.com/achuajays)
+Adarsh Ajay  - [GitHub](https://github.com/achuajays)
 
 Project Link: [https://github.com/achuajays/StudyBuddy-AI.git](https://github.com/achuajays/StudyBuddy-AI.git)
 
